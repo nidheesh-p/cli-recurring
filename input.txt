@@ -1,0 +1,11 @@
+Add Donor Greg $1000
+Add Donor Janine $100
+Add Donor Nidheesh $1000
+Add Campaign SaveTheDogs
+Add Campaign HelpTheKids
+Donate Greg SaveTheDogs $100
+Donate Greg HelpTheKids $150
+Donate Janine SaveTheDogs $30
+Donate Nidheesh HelpTheKids $110
+Donate Nidheesh SaveTheDogs $900
+Donate Nidheesh HelpTheKids $800
