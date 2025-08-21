@@ -1,8 +1,7 @@
-# GoFundMe Recurring Donation System
+# Recurring Donation System
 
 Owner: Nidheesh Puthalath
 Date: 08/20/2025
-Built for: Take home coding assessment for the GoFundMe Staff Software Engineer position.
 
 A simple command-line application to manage donors, campaigns, and recurring donations. The system processes commands to add donors/campaigns and collect donations. The system will enforce donor limits and ignore any donations if it goes over the limit. After processing all the commands, the system will generate a summary reports.
 
